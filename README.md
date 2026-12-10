@@ -14,6 +14,7 @@ https://github.com/user-attachments/assets/ab7cf210-d3f9-4c88-9d02-455dd0f12be1
 (Run python scripts//make.py if already set up tools.)
 
 ## Using the games in your own scripts
+(Just check which offset to callasm from offsets.ini by refering assembly/overworld_scripts/game_corner_scripts.s . I'm too lazy to say anything else, below info is about the custom macros if you don't wanna go callasm way.)
 Every game has a ready-made subroutine in assembly/overworld_scripts/game_corner_scripts.s - fee, yes/no prompt, music, launch, payout:
     call GC_Play_Snake            @ then: release / end
 Available: GC_Play_VoltorbFlip, Snake, FlappyBird, BlockStacker, BlackJack, Derby, Pachinko,
