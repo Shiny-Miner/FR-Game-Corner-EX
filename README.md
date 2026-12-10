@@ -24,7 +24,7 @@ Or launch a game directly:   callnative StartSnake  /  waitstate
 Winnings of fee-based games come back in VAR_TEMP_4 (GAME_CORNER_VAR_WINNINGS).
 Text is in strings/gc_text.string. The menu is GC_ShowGameMenu (setvar VAR_0x8004, page).
 
-## Settings - include/game_corner_expansion.h
+## Settings - include/new/game_corner_expansion.h
 - Saved vars/flags: Flappy high score var 0x4029; Derby flags 0x4A7/0x4A8
   and vars 0x408C-0x4097. Set FLAPPY_VAR_HIGH_SCORE to 0 to disable saving.
 - Gacha's won species is left in VAR_TEMP_5 for the script (VAR_TEMP_TRANSFERRED_SPECIES).
