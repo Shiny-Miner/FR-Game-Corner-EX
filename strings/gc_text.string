@@ -1,0 +1,68 @@
+#org @GC_Text_GiveCase
+Hi! I'm testing the new Game Corner\nminigames.\pHere, take this COIN CASE!
+
+#org @GC_Text_GaveCoins
+I put 500 COINS in it for you.
+
+#org @GC_Text_TopUp
+Running low on COINS?\nHere are 500 more!
+
+#org @GC_Text_WhichGame
+Want to play some Game Corner\ngames?
+
+#org @GC_Text_NoCoinCase
+You need a COIN CASE to play.
+
+#org @GC_Text_NotEnough
+You don't have enough COINS...
+
+#org @GC_Text_Declined
+Come back any time!
+
+#org @GC_Text_YouWon
+You won\n[BUFFER1] COINS!
+
+#org @GC_Text_AskPlay
+This is VOLTORB FLIP!\nIt costs 50 COINS to play.\pWant to play?
+
+#org @GC_Text_ComeAgain
+Too bad.\nTry again soon!
+
+#org @GC_Text_KeepGoing
+You've made [BUFFER1] COINS.\nKeep going?
+
+#org @GC_Text_PromptSnake
+It's SNAKE!\nIt costs 25 COINS to play.\pWant to play?
+
+#org @GC_Text_PromptFlappy
+It's FLAPPY BIRD!\nIt costs 25 COINS to play.\pWant to play?
+
+#org @GC_Text_PromptBlocks
+It's BLOCK STACKER!\nIt costs 25 COINS to play.\pWant to play?
+
+#org @GC_Text_PromptMeowth
+It's a PINBALL MACHINE!\nMEOWTH stage costs 25 COINS.\pWant to play?
+
+#org @GC_Text_PromptDiglett
+It's a PINBALL MACHINE!\nDIGLETT stage costs 50 COINS.\pWant to play?
+
+#org @GC_Text_PromptSeel
+It's a PINBALL MACHINE!\nSEEL stage costs 25 COINS.\pWant to play?
+
+#org @GC_Text_PromptGengar
+It's a PINBALL MACHINE!\nGENGAR stage costs 100 COINS.\pWant to play?
+
+#org @GC_Text_PromptBlackjack
+It's BLACKJACK!\nBet your COINS against the dealer.\pWant to play?
+
+#org @GC_Text_PromptDerby
+It's the DERBY!\nBet on a racer and win COINS.\pWant to watch the race?
+
+#org @GC_Text_PromptPachinko
+It's PACHINKO!\nWant to play?
+
+#org @GC_Text_GachaParty
+Congratulations!\nYou got [BUFFER1]!
+
+#org @GC_Text_GachaPC
+Congratulations!\nYou got [BUFFER1]!\p[BUFFER1] was sent to your PC.
